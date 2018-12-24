@@ -19,3 +19,6 @@ Example:
 
 # Client Side Implementation
 
+
+# Note:
+* You may need to use a inline form(<form class="form-inline">) instead of a normal bootstrap form to hold the input textbox. Otherwise, you may have layout issue as the magnifier may be in the different row than the textbox, not next to it.
