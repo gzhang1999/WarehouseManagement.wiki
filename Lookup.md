@@ -2,6 +2,11 @@ Lookup is a control that has a litter magnifier next to it. Click the magnifier 
 Example:
 
 # Server Side Configuration
+* Add record in table **_lookup_textbox_**
+** command: The SQL command that will return all the values. All columns will be displayed at the client
+** enum_class: Not Supported at this moment
+** return_column: When the user chooses any record, the value from the return column will be returned and displayed in the controller that invoke this lookup configuration
+** variable: business ID for this lookup configuration. The client will use the same value to find this configuration.
 
 # Client Side Configuration
 * The controller needs to be an input text box
