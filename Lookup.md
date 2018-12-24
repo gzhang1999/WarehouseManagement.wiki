@@ -4,6 +4,11 @@ Example:
 # Server Side Configuration
 
 # Client Side Configuration
+* The controller needs to be an input text box
+* The controller needs to have _**data-controltype='lookup'**_
+* The controller needs to hava _**data-variable='Your-Variable-Name'**_
+** The server code will use the 'variable' to find the configuration that will list all the possible values
+
 
 # Server Side Implementation
 
