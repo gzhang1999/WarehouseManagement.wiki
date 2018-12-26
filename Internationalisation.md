@@ -1,5 +1,5 @@
 # Server
-We will use the thymeleaf's international solution. 
+We will use the thymeleaf's Internationalisation solution. 
 
 Translation is defined in resources/i18n/messages_xx_XX.properties
 Standard way to do the translation:
