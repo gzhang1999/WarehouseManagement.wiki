@@ -14,7 +14,7 @@ In this project, we allow the client to create a dropdown list with options gene
 * * * In order to make a enum class as a source of dropdown list, the enum needs to implements EnumWithDescription<String>. Then we can define the enum with an description and get the description by ENUM_NAME.getDescription()
 * * * The enum value will come the option's value and the description will become the option's display
 * * * Example: 
-'''java
+```java
     public enum TrailerState implements EnumWithDescription<String>{
         EXPECTED("Expected"),    // State before the trailer arrive
         CHECKED_IN("Checked In"),  // State when the trailer arrived, before start loading / unloadind
@@ -35,7 +35,7 @@ In this project, we allow the client to create a dropdown list with options gene
         }
     }
 
-'''
+```
 
 # Client Side Configuration
 
