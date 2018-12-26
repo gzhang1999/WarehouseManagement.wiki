@@ -36,10 +36,19 @@ In this project, we allow the client to create a dropdown list with options gene
     }
 
 ```
+* Define the options in table _**dropdown_options**_
+** For some dropdown list that not suitable for SQL command nor enum class(like inventory status), we can leave the _command _and _enum _fields in table _**dropdown_list**_ empty. Instead, we can define all the possible options in table _**dropdown_options**_ with _value _and _text_. Dropdownlist_id field is a foreign key to _**dropdown_list**_
 
 # Client Side Configuration
+Once you have setup the data source in the server side, you can setup the dropdown list in the client side as simple as one line code
+<select class="form-control"  id="XXXX" name="XXXX" **data-variable**="VARIABLE" **data-selected-option**="SELECTED-VALUE"></select>
+* data-variable: used to retrieve the data from server. Should be same as _**dropdown_list**_.variable
+* data-selected-option: Selected option when initial the dropdown list. Optional. If this attribute is empty, then the first option(may be an blank option) will be selected.
 
 # Server Side Implementation
+Refer to se.gzhang.scm.wms.framework.controls.service.DropdownListService
 
 # Client Side Implementation
+Refer to /js/control/webpage_controller_init.js, loadDropdownList() function
+
 
