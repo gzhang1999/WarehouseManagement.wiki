@@ -35,3 +35,11 @@ example:
 ```html
 <div>$.i18n("variable")</div>
 ```
+
+## Customization on jquery.i18n
+A customized version of jqeury.i18n is used in this project. 
+
+file: js/src/i18n/jquery.i18n.customized.js
+
+Customized:
+A new function is added: $.i18nwd(key, defaultValue, param1). It now can accept a default value . In case the key doesn't exist, $.i18n(key, param1) will return the key itself while $.i18nwd will return the defaultValue
