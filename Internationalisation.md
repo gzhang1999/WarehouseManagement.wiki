@@ -5,7 +5,9 @@ Translation is defined in resources/i18n/messages_xx_XX.properties
 
 Standard way to do the translation:
 
-```<div th:text="#{variable}"></div>```
+```html
+<div th:text="#{variable}"></div>
+```
 
 Then define variable in the messages_xx_XX.properties
 
@@ -20,4 +22,6 @@ We will use the i18n.js ([i18njs.com](http://i18njs.com/)) to do the translation
 
 example:
 
-```<div>$.i18n("variable")</div>```
+```html
+<div>$.i18n("variable")</div>
+```
