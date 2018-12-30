@@ -4,4 +4,4 @@ Welcome to the WarehouseManagement wiki!
 
 [[Internationalisation|Internationalisation]]
 
-[[Global Variables||Global Variables]]
+[[Global Variables||GlobalVariables]]
