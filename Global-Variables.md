@@ -1,12 +1,12 @@
 Global variables can be accessible from any webpage.
 
-# Server Implementation
-All global variables will be saved in session so they are use user specific.
-
 Available variable
 
 * warehouse_id: Current login warehouse's ID
 * warehouse_name: Current login warehouse's name
+
+# Server Implementation
+All global variables will be saved in session so they are use user specific.
 
 # Server Implementation
 You can always get / set the global variable by
