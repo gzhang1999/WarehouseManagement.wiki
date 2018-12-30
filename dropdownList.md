@@ -51,4 +51,5 @@ Refer to se.gzhang.scm.wms.framework.controls.service.DropdownListService
 # Client Side Implementation
 Refer to /js/control/webpage_controller_init.js, loadDropdownList() function
 
-
+# Internationalisation
+It will use the client size i18n solution to load the localized message. The key in the json file is "dropdown.variableName.value". If it can't find the entry, it will use the text without any localization
