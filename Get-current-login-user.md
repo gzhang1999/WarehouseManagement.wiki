@@ -1,12 +1,12 @@
 You can always get the current login user by calling userService.getCurrentLoginUser();
 You will need to 
-'''java
+```java
 @Autowired
 UserService userService;
-'''
+```
 
 Then 
 
-'''java
+```java
 User user = userService.getCurrentLoginUser();
-'''
+```
