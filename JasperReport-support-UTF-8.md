@@ -4,4 +4,4 @@ Since iReport 3.6.1, we will need to use the 'Font extension' feature to support
 
 Font available in this project:
 
-Arial Unicode
+Arial Unicode(/src/main/resources/static/fonts/ARIALUNI.TTF)
