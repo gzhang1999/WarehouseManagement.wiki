@@ -7,3 +7,5 @@
 [[Internationalisation|Internationalisation]]
 
 [[Global Variables|Global Variables]]
+
+[[Reports|Reports]]
