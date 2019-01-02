@@ -4,6 +4,7 @@ Available variable
 
 * warehouse_id: Current login warehouse's ID
 * warehouse_name: Current login warehouse's name
+* [[current login user|Get current login user]]
 
 # Server Implementation
 All global variables will be saved in session so they are use user specific.
