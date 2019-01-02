@@ -31,7 +31,9 @@ Setup a report trigger point at table _**report_trigger_point**_
 
 # Step 4: Print report
 use ReportService.printReport(String triggerPointName, Map<String, Object> reprotParameters) to print all the reports that associated with the trigger point. 
+
 Map<String, Object> reprotParameters needs to have the required parameters that defined in the *.jasper report template. It can have values for key: key1 ~ key5. The values will be saved in the report archive table so that we can know the business values associated with this report
+
 example(receiving document for trailer):
 ```java
 
