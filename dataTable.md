@@ -52,5 +52,7 @@ N/A
 # Client Side Implementation
 The tables are initialized in /js/control/webpage_controller_init.js / initDataTable() function. It will read the custmoized data attribute and initialize the table accordingly.
 
+# Known Issues
+Please refer to [DataTable Known Issues|DataTable Known Issues] to learn all the known issues when using datatable in this project and how to fix them
 
 
