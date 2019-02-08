@@ -13,9 +13,9 @@ Example:
 * The controller needs to have _**data-controltype='lookup'**_
 * The controller needs to hava _**data-variable='Your-Variable-Name'**_
 * * The server code will use the 'variable' to find the configuration that will list all the possible values
-* For any other controller that related to this control, you can setup the following configuration so that when the user select one value in the lookup, this controller will be filled with related value as well
+* For any other control that related to this control, you can setup the following configuration so that when the user select one value in the lookup, this control will be filled with related value as well
 * * _**data-lookup='The lookup controller ID'**_
-* * _**data-variable="Another_Variable_Name"**_ a variable that exists in the return result of the lookup variable. The value from the result set will be filled into this controller
+* * _**data-variable="Another_Variable_Name"**_ a variable that exists in the return result of the lookup variable. The value from the result set will be filled into this control
 
 # Server Side Implementation
 
