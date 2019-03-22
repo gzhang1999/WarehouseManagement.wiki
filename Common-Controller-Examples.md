@@ -1,8 +1,19 @@
-In this page, we will list several commonly used controller. It is highly suggested that you will follow the examples as best practice
+In this page, we will list several commonly used control. It is highly suggested that you will follow the examples as best practice
 
 # Area
-area will be a dropdown list contains either all areas or areas meets certain criteria
+area will be a [[Dropdown List|dropdownList]] contains either all areas or areas meets certain criteria
 ## Dropdown list - all areas
 ```
 <select class="form-control" id="editInventoryModalAreaName" data-variable="area"></select>
+```
+
+# Location
+Location can be a [[Lookup|Lookup]] or [[Auto Complete|Auto Complete]] or. Due to the limit of the bootstrap, it is not easy to add a [[Lookup|Lookup]] controller in a bootstrap modal. Hence if you need a location controller in the popup modal form, always use [[Auto Complete|Auto Complete]]
+## Lookup
+
+## Auto Complete
+It is always true that the warehouse may have hundreds of thousands of location and it is very time consuming to load all the possible value. Hence we suggest that whenever you want to add a location control in the web page, always have a area control and filter the location by area
+```
+<input type="text" class="form-control" id="xxxxxx" data-autocomplete=true
+    data-variable="location" data-filter-variable="area-control-id" required>
 ```
