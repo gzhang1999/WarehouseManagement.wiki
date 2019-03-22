@@ -20,5 +20,6 @@ It is always true that the warehouse may have hundreds of thousands of location 
 ```
 The area control need to have a name = 'area_id'
 ```
-<select class="form-control" id="editInventoryModalAreaName" name="area_id" data-variable="area"></select>
+<select class="form-control" id="editInventoryModalAreaName" 
+    name="area_id" data-variable="area"></select>
 ```
