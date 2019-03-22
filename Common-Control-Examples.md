@@ -18,3 +18,7 @@ It is always true that the warehouse may have hundreds of thousands of location 
 <input type="text" class="form-control" id="xxxxxx" data-autocomplete=true
     data-variable="location" data-filter-variable="area-control-id" required>
 ```
+The area control need to have a name = 'area_id'
+```
+<select class="form-control" id="editInventoryModalAreaName" name="area_id" data-variable="area"></select>
+```
