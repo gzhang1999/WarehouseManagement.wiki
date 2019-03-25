@@ -14,6 +14,8 @@ This is used when one entity contains another entity, so we need to keep referen
 
 Area.java
 ```java
+    // mappedBy is the field name in the other side
+    // For example, field area in the Location.java
     @OneToMany(
             mappedBy = "area",
             cascade = CascadeType.ALL,
@@ -21,6 +23,8 @@ Area.java
     )
     private List<Location> locations = new ArrayList<>();
 ```
+
+
 Location.java
 ```java
     @ManyToOne(fetch = FetchType.LAZY)
