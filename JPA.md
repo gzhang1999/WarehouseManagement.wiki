@@ -31,3 +31,17 @@ Location.java
     @JoinColumn(name = "area_id")
     private Area area;
 ```
+
+# Many to Many / uni-direction
+Example: User and Role. A user can belong to multiple roles and a role can have multiple users. We only keep the roles information in the User class.
+
+User.java
+```java
+@ManyToMany(cascade = CascadeType.ALL, fetch = FetchType.EAGER)
+    @JoinTable(name = "user_role", joinColumns = @JoinColumn(name = "user_id"), inverseJoinColumns = @JoinColumn(name = "role_id"))
+    private Set<Role> roles;
+```
+Role.java
+```
+// No reference back to user is needed
+```
