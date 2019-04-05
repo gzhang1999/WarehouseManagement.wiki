@@ -1,0 +1,5 @@
+Some field may support Function Key(F1 ~ F12). The common function key is list
+# F3
+Generate a sequential number. For example, generate a fake LPN
+# F5
+Reload a auto complete or dropdown list controller's content
