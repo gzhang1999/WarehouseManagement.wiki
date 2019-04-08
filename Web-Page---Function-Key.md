@@ -11,3 +11,5 @@ Reload a auto complete or dropdown list controller's content
     data-fkey="F3" data-variable="lpn">
 ```
 The server will use the 'variable' to find the right configuration and generate the next number(for F3 key)
+
+We are using js/shortcut.js to handle all the function key and query from the server only when the current focused control has the data-fkey configured and matched
