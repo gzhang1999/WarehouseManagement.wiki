@@ -48,7 +48,7 @@ Role.java
 
 # Many(1 object) to One(2 object) / uni-direction
 Example: One work instruction may have 2 locations, one FROM location and one TO location
-se.gzhang.scm.wms.work.model.WorkInstruction
+`se.gzhang.scm.wms.work.model.WorkInstruction`
 ```java
 
     @ManyToOne(fetch = FetchType.EAGER)
