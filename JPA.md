@@ -45,3 +45,17 @@ Role.java
 ```
 // No reference back to user is needed
 ```
+
+# Many(1 object) to One(2 object) / uni-direction
+Example: One work instruction may have 2 locations, one FROM location and one TO location
+se.gzhang.scm.wms.work.model.WorkInstruction
+```java
+
+    @ManyToOne(fetch = FetchType.EAGER)
+    @JoinColumn(name = "source_location_id", referencedColumnName="location_id")
+    private Location sourceLocation;
+
+    @ManyToOne(fetch = FetchType.EAGER)
+    @JoinColumn(name = "destination_location_id", referencedColumnName="location_id")
+    private Location destinationLocation;
+``` 
