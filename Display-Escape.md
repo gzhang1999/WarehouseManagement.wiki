@@ -11,4 +11,9 @@ var escapeDisplay = function(id, variable, code)
 This function will get the list of possible values from the variable. It them get the description according to the code. Since this is a AJAX call to get the possible values, we will need the id of the control so that we can display the description in the control by the id.
 
 HTML Example:
+```html
 
+<td id='shipment-line-state-xxxx'> 
+    escapeDisplay("shipment-line-state-xxxx", "shipmentLineState", shipmentLine.state)
+</td>
+```
