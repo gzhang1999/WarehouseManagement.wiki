@@ -10,4 +10,6 @@
 
 [[Reports|Reports]]
 
+[[Error|Error]]
+
 [[Database|database]]
