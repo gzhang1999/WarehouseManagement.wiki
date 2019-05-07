@@ -34,3 +34,6 @@ $.ajax({url : url})
       }
  });
 ```
+
+# Error Code
+[[Error Code|Error Code]]
