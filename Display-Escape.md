@@ -6,14 +6,15 @@ See [[Dropdown List|dropdownList]]. The client will use the same URL to get the 
 # Client Side Configuration
 The client side configuration is implemented in js/miscellaneous.js, function escapeDisplay. 
 ```javascription
-var escapeDisplay = function(id, variable, code)
+var escapeDisplays = function()
 ```
-This function will get the list of possible values from the variable. It them get the description according to the code. Since this is a AJAX call to get the possible values, we will need the id of the control so that we can display the description in the control by the id.
+
+This function will loop all the controls that have **_data-escapedisplay=true_** and get all the possible data list(key value pair list) by the 
+_**data-variable='shipmentLineState'**_ . Then comparing with the actual value of the control(get by control.html()). If the value matches with one key, display the value.
 
 HTML Example:
 ```html
 
-<td id='shipment-line-state-xxxx'> 
-    escapeDisplay("shipment-line-state-xxxx", "shipmentLineState", shipmentLine.state)
+<td id='shipment-line-state-xxxx' data-escapedisplay=true data-variable='shipmentLineState'> 
 </td>
 ```
