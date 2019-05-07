@@ -9,4 +9,4 @@ We will always start with sd, stands for StandProduct, then following by a meani
 
 | Error Code  | Message |
 | ------------- | ------------- |
-| sd.PickCancelError.IncorrectState  | Can't cancel the pick, as the pick is not in the right state |
+| sd.PickException.NotValidStateForCancel  | Can't cancel the pick, as the pick is not in the right state |
