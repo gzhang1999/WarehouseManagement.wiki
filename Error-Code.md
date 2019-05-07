@@ -4,6 +4,7 @@ For example, for Chinese error message, the display message will be defined in /
 
 # Error Code
 We will always start with sd, stands for StandProduct, then following by a meaningful message. Current(5/7/2019) we don't support parameter in the message; 
+
 [[Error Code - Chinese|Error Code - Chinese]]
 
 | Error Code  | Message |
