@@ -1,0 +1,1 @@
+<input type="checkbox" class="form-control mx-sm-1" id="xxxxxx" name="xxxx" data-cbtype="tri-state">
