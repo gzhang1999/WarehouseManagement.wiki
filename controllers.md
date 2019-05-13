@@ -1,6 +1,6 @@
 [[Dropdown List|dropdownList]]
 
-[[Tri-State Checkbox|triStateCheckBox]]
+[[Tri-State Checkbox|Tri-State Checkbox]]
 
 [[Lookup|Lookup]]
 
